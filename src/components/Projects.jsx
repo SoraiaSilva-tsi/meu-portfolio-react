@@ -8,13 +8,13 @@ const data = [
     id: 1, // Adicionado ID para a chave (key) do React
     img: projetoImg,
     titulo: 'Meu Portfólio',
-    link: '#'
+    link: 'https://github.com/SoraiaSilva-tsi/meu-portfolio'
   },
   {
     id: 2,
     img: projetoImg,
     titulo: 'Meu Portfólio React',
-    link: '#'
+    link: 'https://github.com/SoraiaSilva-tsi/meu-portfolio-react'
   }
 ];
 
